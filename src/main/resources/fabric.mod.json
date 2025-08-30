@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "ridermod",
+	"version": "${version}",
+	"name": "RiderMod",
+	"description": "这是描述",
+	"authors": [
+		"哈罗米亚"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/ridermod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.hmly.ridermod.RiderMod"
+		],
+		"fabric-datagen": [
+			"com.hmly.ridermod.RiderModDataGenerator"
+		],
+        "client": [
+            "com.hmly.ridermod.RiderModClient"
+        ]
+	},
+	"mixins": [
+		"ridermod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
